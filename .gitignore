@@ -31,8 +31,3 @@ Thumbs.db
 *.local
 .turbo/
 .cache/
-
-# Internal planning / security notes
-.skill/
-ice-backend/architecture_contract.md
-ice-backend/networking_protocol.md
