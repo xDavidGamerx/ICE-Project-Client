@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+dist/
+build/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime / cache
+*.pid
+*.seed
+*.local
+.turbo/
+.cache/
+
+# Internal planning / security notes
+.skill/
+ice-backend/architecture_contract.md
+ice-backend/networking_protocol.md
